@@ -1,0 +1,5 @@
+{
+  "FC1": {"raw_files": 3, "processed_files": 1, "voltage_kind": "stack", "time_unit": "h", "channels": ["current", "hydrogen_outlet_flow", "air_outlet_pressure", "coolant_inlet_temp"]},
+  "FC2": {"raw_files": 1, "processed_files": 1, "voltage_kind": "stack", "time_unit": "h", "channels": ["current", "hydrogen_outlet_flow", "air_outlet_pressure", "coolant_inlet_temp"]},
+  "FC3": {"raw_files": 20, "processed_files": 0, "voltage_kind": "cell", "time_unit": "s", "channels": ["current", "total_anode_stack_flow", "pressure_cathode_outlet", "temp_anode_endplate"]}
+}
