@@ -1,0 +1,165 @@
+{
+  "verdict": "PASS",
+  "verified_utc": "2026-12-21T05:35:04.087770+00:00",
+  "copy_dir": "CEMA-LR_F3\\test\\test33\\results\\safe_dev_copies",
+  "files_verified": 22,
+  "byte_exact_reconstruction": true,
+  "details": [
+    {
+      "output_file": "data/FC1_train_seg01_FC1_raw_part1.csv",
+      "row_count": 65535,
+      "byte_exact_match": true,
+      "first_excluded_time_h": null
+    },
+    {
+      "output_file": "data/FC1_train_seg01_FC1_raw_part2.csv",
+      "row_count": 37890,
+      "byte_exact_match": true,
+      "first_excluded_time_h": 815.0071231
+    },
+    {
+      "output_file": "data/FC1_validation_seg01_FC1_raw_part2.csv",
+      "row_count": 13114,
+      "byte_exact_match": true,
+      "first_excluded_time_h": 925.0033233
+    },
+    {
+      "output_file": "data/FC2_train_seg01_FC2_raw_part1.csv",
+      "row_count": 65535,
+      "byte_exact_match": true,
+      "first_excluded_time_h": null
+    },
+    {
+      "output_file": "data/FC2_train_seg01_FC2_raw_part2.csv",
+      "row_count": 26119,
+      "byte_exact_match": true,
+      "first_excluded_time_h": 722.0043353
+    },
+    {
+      "output_file": "data/FC2_validation_seg01_FC2_raw_part2.csv",
+      "row_count": 11444,
+      "byte_exact_match": true,
+      "first_excluded_time_h": 818.00838
+    },
+    {
+      "output_file": "data/FC3_train_seg01_FC3_seg01_50_h.csv",
+      "row_count": 179360,
+      "byte_exact_match": true,
+      "first_excluded_time_h": null
+    },
+    {
+      "output_file": "data/FC3_train_seg02_FC3_seg02_100_h.csv",
+      "row_count": 179360,
+      "byte_exact_match": true,
+      "first_excluded_time_h": null
+    },
+    {
+      "output_file": "data/FC3_train_seg03_FC3_seg03_150_h.csv",
+      "row_count": 179360,
+      "byte_exact_match": true,
+      "first_excluded_time_h": null
+    },
+    {
+      "output_file": "data/FC3_train_seg04_FC3_seg04_200_h.csv",
+      "row_count": 179360,
+      "byte_exact_match": true,
+      "first_excluded_time_h": null
+    },
+    {
+      "output_file": "data/FC3_train_seg05_FC3_seg05_250_h.csv",
+      "row_count": 179360,
+      "byte_exact_match": true,
+      "first_excluded_time_h": null
+    },
+    {
+      "output_file": "data/FC3_train_seg06_FC3_seg06_300_h.csv",
+      "row_count": 179360,
+      "byte_exact_match": true,
+      "first_excluded_time_h": null
+    },
+    {
+      "output_file": "data/FC3_train_seg07_FC3_seg07_350_h.csv",
+      "row_count": 179360,
+      "byte_exact_match": true,
+      "first_excluded_time_h": null
+    },
+    {
+      "output_file": "data/FC3_train_seg08_FC3_seg08_400_h.csv",
+      "row_count": 179360,
+      "byte_exact_match": true,
+      "first_excluded_time_h": null
+    },
+    {
+      "output_file": "data/FC3_train_seg09_FC3_seg09_450_h.csv",
+      "row_count": 179360,
+      "byte_exact_match": true,
+      "first_excluded_time_h": null
+    },
+    {
+      "output_file": "data/FC3_train_seg10_FC3_seg10_500_h.csv",
+      "row_count": 179360,
+      "byte_exact_match": true,
+      "first_excluded_time_h": null
+    },
+    {
+      "output_file": "data/FC3_train_seg11_FC3_seg11_550_h.csv",
+      "row_count": 179360,
+      "byte_exact_match": true,
+      "first_excluded_time_h": null
+    },
+    {
+      "output_file": "data/FC3_train_seg12_FC3_seg12_600_h.csv",
+      "row_count": 179360,
+      "byte_exact_match": true,
+      "first_excluded_time_h": null
+    },
+    {
+      "output_file": "data/FC3_train_seg13_FC3_seg13_650_h.csv",
+      "row_count": 179360,
+      "byte_exact_match": true,
+      "first_excluded_time_h": null
+    },
+    {
+      "output_file": "data/FC3_train_seg14_FC3_seg14_700_h.csv",
+      "row_count": 179360,
+      "byte_exact_match": true,
+      "first_excluded_time_h": null
+    },
+    {
+      "output_file": "data/FC3_validation_seg15_FC3_seg15_750_h.csv",
+      "row_count": 179360,
+      "byte_exact_match": true,
+      "first_excluded_time_h": null
+    },
+    {
+      "output_file": "data/FC3_validation_seg16_FC3_seg16_800_h.csv",
+      "row_count": 179360,
+      "byte_exact_match": true,
+      "first_excluded_time_h": null
+    }
+  ],
+  "fc3_segments_verified": {
+    "train": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "validation": [
+      15,
+      16
+    ]
+  },
+  "sample_export_verified": null,
+  "locked_zone_bytes_in_copies": 0
+}

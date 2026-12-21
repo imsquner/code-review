@@ -1,0 +1,68 @@
+{
+  "verdict": "PASS",
+  "files_verified": 10,
+  "locked_zone_bytes_in_copies": 0,
+  "slice_notice": "Public review slice carved strictly from verified Stage 3B safe_dev_copies/data/ (train/validation only; zero locked test bytes). See SLICE_NOTE.md for exact slice rules.",
+  "details": [
+    {
+      "output_file": "data/FC1_train_seg01_FC1_raw_part1.csv",
+      "row_count": 5000,
+      "slice_source_total_rows": 65535,
+      "locked_zone_bytes": 0
+    },
+    {
+      "output_file": "data/FC1_train_seg01_FC1_raw_part2.csv",
+      "row_count": 5000,
+      "slice_source_total_rows": 37890,
+      "locked_zone_bytes": 0
+    },
+    {
+      "output_file": "data/FC1_validation_seg01_FC1_raw_part2.csv",
+      "row_count": 8500,
+      "slice_source_total_rows": 13114,
+      "locked_zone_bytes": 0
+    },
+    {
+      "output_file": "data/FC2_train_seg01_FC2_raw_part1.csv",
+      "row_count": 5000,
+      "slice_source_total_rows": 65535,
+      "locked_zone_bytes": 0
+    },
+    {
+      "output_file": "data/FC2_train_seg01_FC2_raw_part2.csv",
+      "row_count": 20000,
+      "slice_source_total_rows": 26119,
+      "locked_zone_bytes": 0
+    },
+    {
+      "output_file": "data/FC2_validation_seg01_FC2_raw_part2.csv",
+      "row_count": 11444,
+      "slice_source_total_rows": 11444,
+      "locked_zone_bytes": 0
+    },
+    {
+      "output_file": "data/FC3_train_seg03_FC3_seg03_150_h.csv",
+      "row_count": 11959,
+      "slice_source_total_rows": 179360,
+      "locked_zone_bytes": 0
+    },
+    {
+      "output_file": "data/FC3_train_seg04_FC3_seg04_200_h.csv",
+      "row_count": 11960,
+      "slice_source_total_rows": 179360,
+      "locked_zone_bytes": 0
+    },
+    {
+      "output_file": "data/FC3_validation_seg15_FC3_seg15_750_h.csv",
+      "row_count": 11959,
+      "slice_source_total_rows": 179360,
+      "locked_zone_bytes": 0
+    },
+    {
+      "output_file": "data/FC3_validation_seg16_FC3_seg16_800_h.csv",
+      "row_count": 11959,
+      "slice_source_total_rows": 179360,
+      "locked_zone_bytes": 0
+    }
+  ]
+}
