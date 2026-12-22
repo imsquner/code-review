@@ -1,0 +1,126 @@
+{
+  "stage": "3B",
+  "slice_notice": "Public review slice carved strictly from verified Stage 3B safe_dev_copies/data/ (train/validation only; zero locked test bytes). See SLICE_NOTE.md for exact slice rules.",
+  "files": [
+    {
+      "output_file": "data/FC1_train_seg01_FC1_raw_part1.csv",
+      "dataset": "FC1",
+      "role": "raw",
+      "split": "train",
+      "segment_id": 1,
+      "source_id": "FC1_raw_part1",
+      "row_count": 5000,
+      "first_raw_time": 455.2125869,
+      "start_row": 60535,
+      "slice_rule": "last 5000 contiguous data rows (rows 60535..65534)"
+    },
+    {
+      "output_file": "data/FC1_train_seg01_FC1_raw_part2.csv",
+      "dataset": "FC1",
+      "role": "raw",
+      "split": "train",
+      "segment_id": 1,
+      "source_id": "FC1_raw_part2",
+      "row_count": 5000,
+      "first_raw_time": 497.1529761,
+      "start_row": 0,
+      "slice_rule": "first 5000 contiguous data rows"
+    },
+    {
+      "output_file": "data/FC1_validation_seg01_FC1_raw_part2.csv",
+      "dataset": "FC1",
+      "role": "raw",
+      "split": "validation",
+      "segment_id": 1,
+      "source_id": "FC1_raw_part2",
+      "row_count": 8500,
+      "first_raw_time": 815.0071231,
+      "start_row": 37890,
+      "slice_rule": "first 8500 contiguous data rows"
+    },
+    {
+      "output_file": "data/FC2_train_seg01_FC2_raw_part1.csv",
+      "dataset": "FC2",
+      "role": "raw",
+      "split": "train",
+      "segment_id": 1,
+      "source_id": "FC2_raw_part1",
+      "row_count": 5000,
+      "first_raw_time": 464.1691006,
+      "start_row": 60535,
+      "slice_rule": "last 5000 contiguous data rows (rows 60535..65534)"
+    },
+    {
+      "output_file": "data/FC2_train_seg01_FC2_raw_part2.csv",
+      "dataset": "FC2",
+      "role": "raw",
+      "split": "train",
+      "segment_id": 1,
+      "source_id": "FC2_raw_part2",
+      "row_count": 20000,
+      "first_raw_time": 505.1408675,
+      "start_row": 0,
+      "slice_rule": "first 20000 contiguous data rows"
+    },
+    {
+      "output_file": "data/FC2_validation_seg01_FC2_raw_part2.csv",
+      "dataset": "FC2",
+      "role": "raw",
+      "split": "validation",
+      "segment_id": 1,
+      "source_id": "FC2_raw_part2",
+      "row_count": 11444,
+      "first_raw_time": 722.0043353,
+      "start_row": 26119,
+      "slice_rule": "full (11444 data rows)"
+    },
+    {
+      "output_file": "data/FC3_train_seg03_FC3_seg03_150_h.csv",
+      "dataset": "FC3",
+      "role": "raw",
+      "split": "train",
+      "segment_id": 3,
+      "source_id": "FC3_seg03_150_h",
+      "row_count": 11959,
+      "first_raw_time": 1.765,
+      "start_row": 0,
+      "slice_rule": "every 15th row + last row (11959/179360 rows)"
+    },
+    {
+      "output_file": "data/FC3_train_seg04_FC3_seg04_200_h.csv",
+      "dataset": "FC3",
+      "role": "raw",
+      "split": "train",
+      "segment_id": 4,
+      "source_id": "FC3_seg04_200_h",
+      "row_count": 11960,
+      "first_raw_time": 1.28,
+      "start_row": 0,
+      "slice_rule": "every 15th row + last row, forced rows [26689] (11960/179360 rows)"
+    },
+    {
+      "output_file": "data/FC3_validation_seg15_FC3_seg15_750_h.csv",
+      "dataset": "FC3",
+      "role": "raw",
+      "split": "validation",
+      "segment_id": 15,
+      "source_id": "FC3_seg15_750_h",
+      "row_count": 11959,
+      "first_raw_time": 1.126,
+      "start_row": 0,
+      "slice_rule": "every 15th row + last row (11959/179360 rows)"
+    },
+    {
+      "output_file": "data/FC3_validation_seg16_FC3_seg16_800_h.csv",
+      "dataset": "FC3",
+      "role": "raw",
+      "split": "validation",
+      "segment_id": 16,
+      "source_id": "FC3_seg16_800_h",
+      "row_count": 11959,
+      "first_raw_time": 1.169,
+      "start_row": 0,
+      "slice_rule": "every 15th row + last row (11959/179360 rows)"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "mode": "synthetic_only",
+  "fc1_boundary": null,
+  "fc2_boundary": null,
+  "fc3_boundary": null,
+  "fc3_segment_origins_reviewed": false,
+  "approved_prefixes": [],
+  "exclusive_upper_h": {"FC1": 925, "FC2": 818, "FC3": null},
+  "pending": ["source_byte_limits", "timestamp_mapping", "split_indices", "units", "independent_reviews", "launch_authorization"]
+}
